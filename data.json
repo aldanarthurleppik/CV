@@ -1,0 +1,19 @@
+
+{
+    "nimi": "Aldan",
+    "perekonnanimi": "Leppik",
+    "vanus": 20,
+    "email": "aldan@example.com",
+    "amet": "ÕPILANE",
+    "asukoht": "Tallinn, Eesti",
+    "oskused": [
+        "Meeskonnatöö",
+        "Suhtlemisoskus",
+        "Probleemide lahendamine",
+        "IT-alased teadmised"
+    ],
+    "keeled": [
+        "Eesti keel – emakeel",
+        "Inglise keel – C1"
+    ]
+}

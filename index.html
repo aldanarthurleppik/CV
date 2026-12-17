@@ -1,89 +1,125 @@
 
 <!DOCTYPE html>
 <html lang="et">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minu CV</title>
+    <title>Aldan Leppik - CV</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <div class="cv-container">
 
-        <!-- Vasak pool -->
+        <!-- VASAK PANEEL -->
         <aside class="sidebar">
 
+            <!-- Pildikarussell -->
             <div class="profile-image">
-                <img id="carouselImage" src="pildid/pilt1.jpg" alt="Minu foto">
+                <img
+                    id="carouselImage"
+                    src="pildid/pilt1.jpg"
+                    alt="Minu foto"
+                >
             </div>
 
-            <h1>ALDAN<br>LEPPIK</h1>
-            <h2>ÕPILANE</h2>
+            <!-- Isikuandmed JSON-failist -->
+            <h1 id="nimi"></h1>
+            <h2 id="amet"></h2>
 
+            <!-- Kontakt -->
             <section>
                 <h3>KONTAKT</h3>
-                <p>Telefon: Sinu telefon</p>
-                <p>E-post: Sinu e-post</p>
-                <p>Asukoht: Tallinn, Eesti</p>
+
+                <p id="vanus"></p>
+                <p id="email"></p>
+                <p id="asukoht"></p>
             </section>
 
+            <!-- Oskused JSON-failist -->
             <section>
                 <h3>OSKUSED</h3>
-                <p>Meeskonnatöö</p>
-                <p>Suhtlemisoskus</p>
-                <p>Probleemide lahendamine</p>
-                <p>IT-alased teadmised</p>
+                <div id="oskused"></div>
             </section>
 
+            <!-- Keeled JSON-failist -->
             <section>
                 <h3>KEELED</h3>
-                <p>Eesti keel – emakeel</p>
-                <p>Inglise keel – C1</p>
+                <div id="keeled"></div>
             </section>
 
         </aside>
 
-        <!-- Parem pool -->
+
+        <!-- PAREM PANEEL -->
         <main class="content">
 
+            <!-- Minust -->
             <section>
                 <h2>MINUST</h2>
+
                 <p>
                     Olen motiveeritud ja kohusetundlik noor,
-                    kes soovib pidevalt areneda ja uusi teadmisi omandada.
-                    Hindan meeskonnatööd ning olen valmis uuteks väljakutseteks.
+                    kes soovib pidevalt areneda ja uusi teadmisi
+                    omandada. Hindan meeskonnatööd ning olen
+                    valmis uuteks väljakutseteks.
                 </p>
             </section>
 
+
+            <!-- Haridus -->
             <section>
                 <h2>HARIDUS</h2>
 
                 <h3>Tallinna Tehnikakõrgkool</h3>
-                <p>Masinaehituse bakalaureuseõpe | 2026 – ...</p>
+                <p>
+                    Masinaehituse bakalaureuseõpe |
+                    2026 – ...
+                </p>
 
                 <h3>Tartu Kristjan Jaak Petersoni Gümnaasium</h3>
-                <p>2022 – 2025</p>
+                <p>
+                    2022 – 2025
+                </p>
 
                 <h3>Tartu Rakenduslik Kolledž</h3>
-                <p>Robottehnoloogia | 2022 – 2024</p>
+                <p>
+                    Robottehnoloogia |
+                    2022 – 2024
+                </p>
             </section>
 
+
+            <!-- Töökogemus -->
             <section>
                 <h2>TÖÖKOGEMUS</h2>
+
                 <h3>Töökogemus</h3>
-                <p>Lisa siia oma varasem töökogemus.</p>
+
+                <p>
+                    Lisa siia oma varasem töökogemus.
+                </p>
             </section>
 
+
+            <!-- Lisainfo -->
             <section>
                 <h2>LISAINFORMATSIOON</h2>
-                <p>Huvid: tehnoloogia, autod, muusika ja sport.</p>
+
+                <p>
+                    Huvid: tehnoloogia, autod, muusika ja sport.
+                </p>
             </section>
 
         </main>
 
     </div>
 
+
+    <!-- JavaScript -->
     <script src="script.js"></script>
+
 </body>
 </html>
